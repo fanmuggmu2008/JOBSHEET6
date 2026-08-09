@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TokoOnlineku - Katalog Produk</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi Semantik -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">TokoOnlineku</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#katalog">Katalog Produk</a></li>
+                    </ul>
+                    <!-- Badge Keranjang Belanja -->
+                    <div class="d-flex align-items-center text-white">
+                        <span class="me-2 fw-semibold">Keranjang:</span>
+                        <button type="button" class="btn btn-light position-relative">
+                            🛒 Cart
+                            <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Semantik -->
+    <main>
+        <!-- Hero Banner Section -->
+        <section class="hero-banner text-center text-white d-flex align-items-center">
+            <div class="container">
+                <h1 class="display-5 fw-bold">Selamat Datang di TokoOnlineku</h1>
+                <p class="lead">Dapatkan gadget & elektronik impian Anda dengan harga terbaik!</p>
+            </div>
+        </section>
+
+        <!-- Section Ringkasan Belanja -->
+        <section class="bg-light py-3 border-bottom sticky-top-summary">
+            <div class="container d-flex justify-content-between align-items-center">
+                <h2 class="h5 mb-0">Total Belanja Saat Ini:</h2>
+                <span id="totalPrice" class="h4 mb-0 fw-bold text-success">Rp 0</span>
+            </div>
+        </section>
+
+        <!-- Section Katalog Produk (Grid Bootstrap Responsif) -->
+        <section id="katalog" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4 fw-bold">Katalog Produk Pilihan</h2>
+                <div class="row g-4">
+
+                    <!-- Produk 1 -->
+                    <article class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm product-card">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Smartphone XYZ">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Smartphone Flagship XYZ</h3>
+                                <p class="card-text text-muted flex-grow-1">Spesifikasi: Layar 6.7" OLED, RAM 8GB, Storage 256GB, Kamera 108MP.</p>
+                                <p class="h5 text-primary fw-bold mb-3">Rp 7.500.000</p>
+                                <button class="btn btn-primary w-100 btn-add-cart" data-price="7500000">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Produk 2 -->
+                    <article class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm product-card">
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Laptop Pro">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Laptop Ultrabook Pro</h3>
+                                <p class="card-text text-muted flex-grow-1">Spesifikasi: Intel Core i7 13th Gen, RAM 16GB, SSD 512GB NVMe.</p>
+                                <p class="h5 text-primary fw-bold mb-3">Rp 13.000.000</p>
+                                <button class="btn btn-primary w-100 btn-add-cart" data-price="13000000">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Produk 3 -->
+                    <article class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm product-card">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Headphone Wireless">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Headphone Wireless ANC</h3>
+                                <p class="card-text text-muted flex-grow-1">Spesifikasi: Active Noise Cancelling, Baterai 30 Jam, Bluetooth 5.2.</p>
+                                <p class="h5 text-primary fw-bold mb-3">Rp 1.500.000</p>
+                                <button class="btn btn-primary w-100 btn-add-cart" data-price="1500000">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Semantik -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 TokoOnlineku. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

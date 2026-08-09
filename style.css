@@ -1,0 +1,35 @@
+/* Padding atas agar konten tidak tertutup fixed navbar */
+body {
+    padding-top: 56px;
+}
+
+/* Banner Hero */
+.hero-banner {
+    height: 35vh;
+    background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(0, 0, 0, 0.7)), 
+                url('https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sticky ringkasan total biaya */
+.sticky-top-summary {
+    position: sticky;
+    top: 56px;
+    z-index: 1020;
+}
+
+/* Efek Hover pada Kartu Produk */
+.product-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15) !important;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+}
